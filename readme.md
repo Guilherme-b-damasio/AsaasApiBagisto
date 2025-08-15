@@ -225,8 +225,8 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE.md](L
 ## 🆘 Suporte
 
 - **Documentação Asaas**: https://docs.asaas.com
-- **Issues**: https://github.com/seuusuario/bagisto-asaas/issues
-- **Email**: suporte@seudominio.com
+- **Issues**: https://github.com/Guilherme-b-damasio/bagisto-asaas/issues
+- **Email**: gbdjobs2@gmail.com
 
 ## 🙏 Créditos
 
